@@ -1,0 +1,15 @@
+.venv/
+.env*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+results/
+grid_*/
+*.csv
+*.json
+*.png
+*.jpg
+*.xlsx
+!preview.png
